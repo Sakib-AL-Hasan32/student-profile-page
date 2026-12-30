@@ -238,3 +238,29 @@ main > section {
     margin: 40px 0 24px;
   }
 }
+
+/* Skills */
+
+.skills {
+  color: var(--white);
+  background-color: var(--night);
+}
+
+.skill-groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 32px;
+  margin-top: 24px;
+}
+
+.skills h3 {
+  margin: 0 0 8px;
+  font-size: 1.25rem;
+  color: var(--yellow);
+}
+
+.skills ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
